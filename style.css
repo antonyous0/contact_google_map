@@ -1,0 +1,75 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+:root {
+  --ligh-blue: #0179ff;
+  --sku-blue: #02adfe;
+  --gray: #8d8d8c;
+  --light-gray: #bababa;
+  --bg-color: #f1f2f5;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bg-color);
+}
+#main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.contact_us {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  background-color: #fff;
+  max-width: 900px;
+  padding: 2.5rem 2rem;
+  border-radius: 8px;
+  box-shadow: 2px 2px 10px rgb(0, 0, 0, 0.1);
+}
+.contact_us .content h2 {
+  font-weight: 600;
+  color: var(--ligh-blue);
+}
+.contact_us .content p {
+  font-size: 12px;
+  color: var(--gray);
+  margin: 10px 0px;
+}
+.contact_us .content input,
+.contact_us .content textarea {
+  display: block;
+  width: 100%;
+  margin: 15px 0;
+  padding: 10px;
+  font-size: 12px;
+  border-radius: 5px;
+  border: 1px solid var(--light-gray);
+}
+.contact_us .content .btn_submit {
+  width: 100%;
+  background-color: var(--ligh-blue);
+  color: white;
+  padding: 12px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+.contact_us .content .social {
+  margin: 20px;
+  display: flex;
+  justify-content: center;
+}
+.contact_us .content .social a {
+  color: var(--sku-blue);
+  font-size: 22px;
+  margin: 0 12px;
+}
+.contact_us .map iframe {
+  width: 100%;
+  height: 100%;
+}

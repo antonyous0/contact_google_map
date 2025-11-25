@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact form with map</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <main id="main">
+      <div class="contact_us">
+        <div class="content">
+          <h2>contact us</h2>
+          <p>
+            feel free to reach out for any inquries or feedback, we are here to
+            help!
+          </p>
+          <form>
+            <input type="text" name="Name" id="name" placeholder="Your name" />
+            <input
+              type="email"
+              name="Email"
+              id="email"
+              placeholder="Your email"
+            />
+            <textarea
+              name="message"
+              id="message"
+              placeholder="Your message"
+              rows="6"
+            ></textarea>
+            <button type="submit" class="btn_submit">Send message</button>
+          </form>
+          <div>
+            <div class="social">
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#"><i class="fa-brands fa-google"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3109.760866460168!2d2.350008558631679!3d48.86771597145279!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e17bd837391%3A0x79670dc5bb06d29f!2sSubway!5e1!3m2!1sar!2seg!4v1764108089053!5m2!1sar!2seg"
+            width="600"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
